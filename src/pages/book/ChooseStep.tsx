@@ -8,6 +8,7 @@ import { breakupFromFare } from '@core/utils/fareBreakup';
 import { formatDate, formatDistance, formatDuration, formatINR, formatTime } from '@core/utils/format';
 import { BackButton, Badge, Button, EmptyState, Notice } from '@/components/ui';
 import { Icon } from '@/components/Icon';
+import { StrikeOffer } from '@/components/StrikeOffer';
 import { useBooking, useBookingQuote } from '@/state/Booking';
 import { useOnline } from '@/lib/hooks';
 import { categoryGroup, categoryName, categoryPhoto, type CategoryGroup } from '@/lib/categories';
@@ -296,7 +297,7 @@ export function ChooseStep() {
                     <div className="cab__price">
                       {fare ? (
                         <>
-                          {strike > 0 ? <s className="cab__strike">{formatINR(strike)}</s> : null}
+                          <StrikeOffer was={strike} now={fare.taxableAmount} />
                           <strong>{formatINR(fare.taxableAmount)}</strong>
                           {fare.gst > 0 ? <small className="cab__tax">+ {formatINR(fare.gst)} GST</small> : null}
                           {fare.discount > 0 ? (
