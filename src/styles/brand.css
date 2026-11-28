@@ -153,3 +153,16 @@ h2,
   --shadow-1: 0 1px 2px rgb(15 23 19 / 0.06);
   --shadow-2: 0 3px 10px rgb(15 23 19 / 0.07);
 }
+
+/* The header stays flat and white across the full width (header-icons.css, loaded later, would give its inner row a box of its own). */
+html body .shell .topbar {
+  background: #fff;
+}
+html body .shell .topbar .topbar__inner {
+  background: transparent;
+}
+
+/* The language row uses the brand colour like the rows around it. */
+.setting--lang.setting--blue {
+  --tone: var(--brand);
+}
