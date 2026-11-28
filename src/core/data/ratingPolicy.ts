@@ -1,6 +1,6 @@
 // What the rate-your-driver form asks. The server (functions/src/domain/ratingPolicy.ts) is the authority and checks
 // the same rules; these constants only let the form ask the right questions and explain what is missing.
-// Keep the two files in step. The People Taxi and One Way sites carry a copy of this file in src/core/data.
+// Keep the two files in step. The One Way Car Rentals and One Way sites carry a copy of this file in src/core/data.
 
 /** A rating this low (or lower) must say what went wrong. */
 export const LOW_RATING_MAX = 2;

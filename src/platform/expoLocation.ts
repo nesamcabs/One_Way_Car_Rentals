@@ -1,5 +1,5 @@
 // Browser stand-in for the part of expo-location that ../app/src/services/geoService.ts
-// uses, built on navigator.geolocation. Aliased in vite.config.ts and tsconfig.json.
+// use, built on navigator.geolocation. Aliased in vite.config.ts and tsconfig.json.
 
 export enum PermissionStatus {
   UNDETERMINED = 'undetermined',
