@@ -129,15 +129,21 @@
   display: grid;
   flex: none;
   place-items: center;
-  width: 28px;
-  height: 28px;
+  position: relative;
+  width: 32px;
+  height: 32px;
   padding: 0;
   border: 0;
   border-radius: 50%;
-  background: color-mix(in srgb, var(--muted) 16%, transparent);
-  color: var(--muted);
+  background: color-mix(in srgb, var(--muted) 18%, transparent);
+  color: var(--ink);
   cursor: pointer;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
 }
+/* Wider invisible tap area so a thumb never misses it. */
+.ps-page .ps-search__clear::after { content: ''; position: absolute; inset: -6px -8px; }
+.ps-page .ps-search__clear:active { background: color-mix(in srgb, var(--muted) 30%, transparent); }
 .ps-body {
   flex: 1;
   min-height: 0;

@@ -257,7 +257,7 @@ export function PlaceSearchPage({ config, saved, recent, value, notice, onSelect
                   inputRef.current?.focus();
                 }}
               >
-                <PlaceIcon kind="close" size={16} />
+                <PlaceIcon kind="close" size={17} />
               </button>
             ) : null}
           </div>
