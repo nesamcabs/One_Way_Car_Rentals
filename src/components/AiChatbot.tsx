@@ -6,8 +6,8 @@ import type { AiLeadCustomer, AiLeadTripContext } from '@/lib/aiChatLead';
 
 const BRAND: ChatBrand = {
   id: 'onewaycarrentals',
-  variant: 'oneway',
-  assistantName: 'OneWay AI Concierge',
+  variant: 'people',
+  assistantName: 'One Way Car Rentals Assistant',
   welcome: {
     en: `Hello! 👋 Welcome to **One Way Car Rentals**. I'm your AI travel guide.\n\nI can help with:\n• **One-way drop fares**: pay for one way, not the return\n• **Round trips, airport rides and city rentals**\n• **Choosing the right cab**: Sedan, SUV, Innova Crysta, vans\n• **Upfront fares and our policies**\n\nHow can I help you today?`,
     ta: `வணக்கம்! 👋 **One Way Car Rentals** க்கு வரவேற்கிறோம். நான் உங்கள் AI பயண வழிகாட்டி.\n\nநான் உதவக்கூடியவை:\n• **ஒருவழி டிராப் கட்டணம்**: ஒரு வழிக்கான கட்டணம் மட்டுமே\n• **சுற்றுப் பயணம், விமான நிலையம், உள்ளூர் வாடகை**\n• **சரியான காரைத் தேர்வு செய்ய**: Sedan, SUV, Innova Crysta, வேன்\n• **முன்கூட்டியே தெரியும் கட்டணம், எங்கள் கொள்கைகள்**\n\nஇன்று நான் எப்படி உதவலாம்?`,

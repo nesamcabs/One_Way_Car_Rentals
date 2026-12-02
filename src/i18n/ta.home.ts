@@ -2,14 +2,6 @@
 // Place names stay in English, as they are on road signs and in the booking. See ./ta.ts.
 export const TA_HOME: Record<string, string> = {
   // ── Hero slogans ─────────────────────────────────────────────────────────────────────────────────────────────────
-  'Airport transfers.': 'விமான நிலையப் பயணங்கள்.',
-  'For arrivals & departures.': 'வருகைக்கும் புறப்பாட்டுக்கும்.',
-  'Many destinations.': 'பல இடங்கள்.',
-  'One planned journey.': 'ஒரே திட்டமிட்ட பயணம்.',
-  'There and back.': 'போய் வர.',
-  'One comfortable journey.': 'ஒரே வசதியான பயணம்.',
-  'Another city.': 'வேறொரு நகரம்.',
-  'A simple one-way ride.': 'எளிய ஒருவழிப் பயணம்.',
   'Touch down. Ride on.': 'விமானம் இறங்கியதும், பயணம் தொடரும்.',
   'Your airport journey, made easy.': 'உங்கள் விமான நிலையப் பயணம், எளிதாக.',
   'More places on your plan.': 'உங்கள் திட்டத்தில் இன்னும் பல இடங்கள்.',
@@ -30,6 +22,13 @@ export const TA_HOME: Record<string, string> = {
   'Plan this trip': 'இந்தப் பயணத்தைத் திட்டமிடு',
   'Route guide & tariff': 'வழிகாட்டி & கட்டணம்',
   'More routes': 'மேலும் வழித்தடங்கள்',
+  'Ways to travel': 'பயண வகைகள்',
+  'All {n}': 'எல்லாம் {n}',
+  'Show less': 'குறைவாகக் காட்டு',
+  More: 'மேலும்',
+  Tariff: 'கட்டணம்',
+  'Our fleet': 'எங்கள் வாகனங்கள்',
+  'How it works': 'எப்படிச் செயல்படுகிறது',
   'Where will you go next?': 'அடுத்து எங்கே போகலாம்?',
   'The right vehicle for your group': 'உங்கள் குழுவுக்கு ஏற்ற வாகனம்',
   'Get fares': 'கட்டணங்களைப் பெறு',

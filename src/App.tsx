@@ -15,7 +15,7 @@ import { AccountHold, AuthFlow, LoadError, ProfileSetup } from '@/pages/auth/Aut
 import { LegalGate } from '@/pages/auth/LegalGate';
 import { LoginModal } from '@/components/LoginModal';
 
-// Pages load on demand: the booking map (Leaflet) and the other screens stay out of the first download.
+// Page load on demand: the booking map (Leaflet) and the other screens stay out of the first download.
 const page = <K extends string>(load: () => Promise<Record<K, React.ComponentType<never>>>, name: K) =>
   lazy(async () => ({ default: (await load())[name] as React.ComponentType }));
 const loadBookPage = () => import('@/pages/book/BookPage');
@@ -34,6 +34,7 @@ const EditProfilePage = page(() => import('@/pages/EditProfilePage'), 'EditProfi
 const EmergencyContactPage = page(() => import('@/pages/EmergencyContactPage'), 'EmergencyContactPage');
 const SavedPlacesPage = page(() => import('@/pages/SavedPlacesPage'), 'SavedPlacesPage');
 const PaymentsPage = page(() => import('@/pages/PaymentsPage'), 'PaymentsPage');
+const WalletPage = page(() => import('@/pages/WalletPage'), 'WalletPage');
 const OffersPage = page(() => import('@/pages/OffersPage'), 'OffersPage');
 const SupportPage = page(() => import('@/pages/SupportPage'), 'SupportPage');
 const LegalPage = page(() => import('@/pages/LegalPage'), 'LegalPage');
@@ -141,6 +142,7 @@ export function AppRoutes() {
         <Route path="/account/emergency" element={<EmergencyContactPage />} />
         <Route path="/account/places" element={<SavedPlacesPage />} />
         <Route path="/account/payments" element={<PaymentsPage />} />
+        <Route path="/account/wallet" element={<WalletPage />} />
         <Route path="/offers" element={<OffersPage />} />
         <Route path="/support" element={<SupportPage />} />
         <Route path="/legal" element={<LegalPage />} />

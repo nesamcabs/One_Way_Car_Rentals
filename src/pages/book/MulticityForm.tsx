@@ -28,7 +28,7 @@ import { msg, useT } from '@/i18n';
 
 type StoredMulticityState = MulticityDraft;
 
-const STORAGE_KEY = 'onewaycarrentals.multicity.v1';
+const STORAGE_KEY = 'ow.multicity.v1';
 
 function loadStoredState(): StoredMulticityState {
   try { return loadMulticityDraft(sessionStorage.getItem(STORAGE_KEY)); }

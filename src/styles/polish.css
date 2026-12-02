@@ -1,4 +1,4 @@
-/* One Way Car Rentals home: a photo hero, an animated background and entrance / scroll animations.
+/* People Taxi home: a photo hero, an animated background and entrance / scroll animations.
    Decoration only, and built so nothing can stay hidden:
    - Motion runs only for visitors who have not asked for reduced motion.
    - Scroll effects use the browser's scroll-driven animations (no script). A browser without them
@@ -27,14 +27,14 @@
   right: -120px;
   width: 520px;
   height: 520px;
-  background: radial-gradient(circle, rgb(var(--brand-rgb) / 0.4), transparent 70%);
+  background: radial-gradient(circle, rgb(76 155 255 / 0.4), transparent 70%);
 }
 .home::after {
   top: 300px;
   left: -180px;
   width: 440px;
   height: 440px;
-  background: radial-gradient(circle, rgb(var(--sun-rgb) / 0.3), transparent 70%);
+  background: radial-gradient(circle, rgb(255 197 61 / 0.3), transparent 70%);
 }
 /* A faint map-dot grid across the top of the page, fading out as it goes down. */
 .home__wrap {
@@ -263,7 +263,7 @@
   }
   @supports ((-webkit-background-clip: text) or (background-clip: text)) {
     .hero-copy h1 .hero-accent {
-      background-image: linear-gradient(90deg, #0d8a45 0%, var(--brand-bright) 40%, #0d8a45 80%);
+      background-image: linear-gradient(90deg, var(--brand) 0%, var(--brand-bright) 40%, var(--brand) 80%);
       background-size: 200% 100%;
       -webkit-background-clip: text;
       background-clip: text;
@@ -273,7 +273,7 @@
     /* On the photo the accent is yellow. */
     @media (min-width: 768px) {
       .hero-copy h1 .hero-accent {
-        background-image: linear-gradient(90deg, var(--brand-hover) 0%, var(--brand-bright) 40%, var(--brand-hover) 80%);
+        background-image: linear-gradient(90deg, var(--brand-press) 0%, var(--brand-bright) 40%, var(--brand-press) 80%);
       }
     }
   }
@@ -393,7 +393,7 @@
       inset: 0 0 auto 0;
       z-index: 120;
       height: 3px;
-      background: linear-gradient(90deg, #0d8a45, var(--brand-bright), var(--sun));
+      background: linear-gradient(90deg, var(--brand), var(--brand-bright), #ffc53d);
       transform-origin: 0 50%;
       pointer-events: none;
       animation: pt-progress linear both;
@@ -452,11 +452,11 @@
 }
 @keyframes pt-pin {
   0% {
-    box-shadow: 0 0 0 0 rgb(var(--sun-rgb) / 0.75);
+    box-shadow: 0 0 0 0 rgb(255 197 61 / 0.75);
   }
   70%,
   100% {
-    box-shadow: 0 0 0 22px rgb(var(--sun-rgb) / 0);
+    box-shadow: 0 0 0 22px rgb(255 197 61 / 0);
   }
 }
 @keyframes pt-sheen {

@@ -3,7 +3,7 @@ import { msg, translate } from '@/i18n';
 import './cabParts.css';
 
 // Colourful icons and the fuel picker used on the vehicle cards of all three customer sites. Plain React and inline SVG only,
-// so NESAM, One Way Car Rentals and People Taxi can share it (it imports nothing from any site).
+// so NESAM, One Way Car Rentals and One Way Car Rentals can share it (it imports nothing from any site).
 
 export type CabIconKind = 'seat' | 'ac' | 'bag' | 'driver' | 'road' | 'cng' | 'diesel' | 'info';
 
