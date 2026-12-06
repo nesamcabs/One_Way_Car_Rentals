@@ -30,7 +30,7 @@ export const SUPPORT_SEO: SeoProps = {
 
 export const ABOUT_SEO: SeoProps = {
   title: 'About One Way Car Rentals',
-  description: 'One Way Car Rentals by NESAM Tours and Travels Private Limited: outstation cabs, one-way drop taxis, round trips, airport transfers and local rentals across Tamil Nadu, Bangalore and Pondicherry.',
+  description: 'One Way Car Rentals by Nesam Tours & Travels Private Limited: outstation cabs, one-way drop taxis, round trips, airport transfers and local rentals across Tamil Nadu, Bangalore and Pondicherry.',
   canonical: '/about',
 };
 

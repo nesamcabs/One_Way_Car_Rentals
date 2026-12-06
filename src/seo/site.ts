@@ -4,7 +4,7 @@
 export const SITE = {
   name: 'One Way Car Rentals',
   url: 'https://www.onewaycarrentals.in',
-  legalName: 'NESAM Tours and Travels Private Limited',
+  legalName: 'Nesam Tours & Travels Private Limited',
   phone: '+919025099990',
   email: 'support@nesamcabs.com',
   logo: '/brand/ow-icon-512.png',
@@ -122,7 +122,7 @@ export function siteSchema(): object {
         },
         currenciesAccepted: 'INR',
         paymentAccepted: 'Cash, UPI',
-        address: { '@type': 'PostalAddress', addressLocality: 'Theni', addressRegion: 'Tamil Nadu', postalCode: '625531', addressCountry: 'IN' },
+        address: { '@type': 'PostalAddress', streetAddress: '77/B, Goundar Street, Koduvilarpatti', addressLocality: 'Theni', addressRegion: 'Tamil Nadu', postalCode: '625534', addressCountry: 'IN' },
         geo: { '@type': 'GeoCoordinates', latitude: 10.0104, longitude: 77.4768 },
         openingHoursSpecification: {
           '@type': 'OpeningHoursSpecification',
