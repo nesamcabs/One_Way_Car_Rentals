@@ -1,7 +1,6 @@
 // The wallet as a thing: a taxi-yellow card sticking out of a stitched blue pocket, with the balance on the pocket and a
 // snap button on its flap. The same pocket sits in the profile (as a link to the wallet) and at the top of the wallet page.
 import { Link } from 'react-router-dom';
-import { COMPANY_NAME } from '@core/config/constants';
 import { formatINR } from '@core/utils/format';
 import { Icon } from '@/components/Icon';
 import { useT } from '@/i18n';
@@ -14,7 +13,7 @@ export function WalletPocket({ balance, holder, to, onOpen }: { balance: number;
       <span className="pocket__card" aria-hidden="true">
         <span className="pocket__chip" />
         <span className="pocket__holder">{holder}</span>
-        <span className="pocket__brand">{COMPANY_NAME}</span>
+        <span className="pocket__brand">One Way Car Rentals</span>
       </span>
       <span className="pocket__body">
         <span className="pocket__text">

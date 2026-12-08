@@ -54,12 +54,16 @@ import './styles/ride-corp.css';
 import './styles/drawer-corp.css';
 import './styles/lang-ta.css';
 import './styles/inner-pages.css';
-import './styles/footer-company.css';
+import './styles/booking-calm.css';
+import './styles/footer-pass.css';
 import { keepHomeBehindEveryScreen } from './lib/homeNav';
 import { installStaleVersionReload, installVersionCheck } from '@/shared/components/RouteErrorBoundary';
 import { prefetchWhenIdle, registerDeviceCache } from '@/lib/deviceCache';
 import { App } from './App';
 import { loadSupportNumbers } from '@core/services/supportNumbers';
+import { enableLocalCancellationRule } from '@core/services/rideService';
+
+enableLocalCancellationRule();
 
 // The office's support number, if it set one.
 void loadSupportNumbers({ getItem: (k) => window.localStorage.getItem(k), setItem: (k, v) => window.localStorage.setItem(k, v) });
